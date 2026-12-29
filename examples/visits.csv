@@ -1,0 +1,13 @@
+pair,site,period,day,evening
+1,extended,before,80,20
+1,extended,after,62,48
+1,usual,before,70,20
+1,usual,after,77,23
+2,extended,before,65,15
+2,extended,after,60,35
+2,usual,before,60,20
+2,usual,after,67,23
+3,extended,before,100,20
+3,extended,after,75,40
+3,usual,before,90,20
+3,usual,after,88,22

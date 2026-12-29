@@ -1,0 +1,4 @@
+interface:
+  display_name: "持久化研究"
+  short_description: "跨会话续接研究，用竞争假说、反例和可核证据决定下一步"
+  default_prompt: "请用 $persistent-research 读现有研究断点，判断上次结果改变了什么，继续最有区分力的下一项实验。"
